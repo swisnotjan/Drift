@@ -1,0 +1,31 @@
+{
+  "name": "drift",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "npm run build && playwright test",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node standalone.mjs",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@iconify-json/mage": "^1.2.4",
+    "@mxerf/tappt": "^0.2.0",
+    "culori": "^4.0.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/culori": "^4.0.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  },
+  "private": true
+}
